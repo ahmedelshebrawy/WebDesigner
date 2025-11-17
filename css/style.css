@@ -1,0 +1,419 @@
+:root {
+  --main-color: #005655;
+  --text-color: #6c9d9d;
+  --bg-color: #fff;
+  --light-color: #f3f4f6;
+  --icon: #002049;
+  --event: rgb(158, 4, 4);
+}
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+/* Main Section */
+main {
+  position: relative;
+}
+.home img {
+  height: 100vh;
+  filter: brightness(60%);
+}
+/* Start Navbar Section */
+nav {
+  background-color: var(--main-color);
+  padding: 20px !important;
+  border-radius: 16px;
+  position: absolute;
+  top: -58rem;
+  z-index: 10;
+  margin-bottom: 50px ;
+}
+nav .nav-link {
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+/* .navv{
+  margin-left: 340px !important;
+  
+ 
+} */
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link:active {
+  color: var(--bg-color) !important;
+}
+/* End Navbar Section */
+.contentMainSec {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 18rem;
+}
+.btn {
+  background-color: var(--main-color);
+  color: var(--bg-color);
+  padding: 10px 16px;
+  border-radius: 16px;
+}
+.contentMainSec input {
+  padding: 10px;
+  border-radius: 16px;
+  border: none;
+}
+.contentMainSec input:focus {
+  outline: none;
+}
+/* End Main Section */
+/* Start Properties Section */
+.btn {
+  background-color: var(--main-color);
+  color: var(--bg-color);
+  padding: 10px 16px;
+  border-radius: 16px;
+}
+/*Start section properties*/
+#propertyCarousel2 {
+  position: relative;
+}
+.prev2,
+.nxt2 {
+  position: absolute;
+  top: 100%;
+  transform: translateY(50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: var(--bg-color);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  height: fit-content;
+  width: 60px;
+}
+.prev2:hover,
+.nxt2:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+.section3 {
+  background-color: var(--light-color);
+}
+#propertyCarousel3 {
+  position: relative;
+}
+#propertyCarousel3 .carousel-control-prev,
+#propertyCarousel3 .carousel-control-next {
+  position: static;
+  display: inline-block;
+  width: auto;
+  background: #333;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-transform: capitalize;
+}
+#propertyCarousel3 {
+  text-align: right;
+  padding: 10px 20px;
+}
+.btn {
+  background-color: var(--main-color, #005655);
+  color: var(--bg-color);
+  border-radius: 12px;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background-color: #007b7a;
+  transform: scale(1.05);
+  color: var(--bg-color);
+}
+/*End section properties*/
+/* Section 3 Styles */
+.section3 {
+  background-color: var(--light-color, #f8f9fa);
+  padding: 60px 0;
+}
+.section3 .card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+.section3 .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 86, 85, 0.25);
+}
+.section3 .card-body h5 {
+  color: var(--main-color, #005655);
+  font-weight: 600;
+}
+#propertyCarousel3 {
+  position: relative;
+}
+.prev3,
+.nxt3 {
+  position: static;
+  display: inline-block;
+  background-color: var(--main-color, #005655);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  margin-left: 10px;
+  transition: all 0.3s ease;
+  font-size: 18px;
+}
+.prev3:hover,
+.nxt3:hover {
+  background-color: #007b7a;
+  transform: scale(1.1);
+}
+/* Container for both buttons aligned to right */
+#propertyCarousel3 .carousel-inner {
+  margin-bottom: 20px;
+}
+#propertyCarousel3 button.carousel-control-prev,
+#propertyCarousel3 button.carousel-control-next {
+  text-align: right;
+}
+#propertyCarousel3 {
+  text-align: right;
+  padding-right: 20px;
+}
+/* Start Customer Section */
+.Customer {
+  text-align: center;
+}
+.Customer h2 {
+  font-weight: bold;
+  color: var(--main-color);
+  margin-bottom: 2rem;
+}
+.Customer .card {
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  background-color: var(--bg-color);
+  padding-top: 20px;
+}
+.Customer .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 86, 85, 0.25);
+  cursor: pointer;
+}
+.person {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 4px solid var(--main-color);
+  margin-bottom: 10px;
+}
+.Customer .card-title {
+  font-weight: 600;
+  color: var(--main-color);
+  margin-top: 10px;
+}
+.Customer .card-text {
+  font-size: 0.95rem;
+  color: var(--text-color);
+  margin: 15px 0;
+  font-style: italic;
+}
+.Customer .fa-star {
+  margin-top: 10px;
+}
+/* End Customer Section */
+/* Start Find Home Section */
+.find-home {
+  padding: 60px 0;
+}
+.find-home .circle-icon {
+  background-color: var(--main-color, #007bff);
+  color: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+.find-home .circle-icon:hover {
+  background-color: white;
+  color: var(--main-color, #007bff);
+  box-shadow: 0 6px 16px rgba(0, 123, 255, 0.3);
+  transform: scale(1.1);
+  cursor: pointer;
+}
+.find-home .text h3 {
+  font-weight: 600;
+  color: #222;
+}
+.find-home .text small {
+  color: #777;
+  display: block;
+  line-height: 1.6;
+}
+/* End Find Home Section */
+/* Start Agents */
+.box {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.box:hover {
+  cursor: pointer;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+.circle {
+  background: rgba(0, 86, 85, 0.4);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.circle:hover {
+  color: var(--bg-color);
+  background-color: rgba(0, 86, 85);
+  box-shadow: 0 4px 15px rgba(0, 86, 85, 0.4);
+  transform: scale(1.1);
+}
+/* End Agents */
+/* Start Contact Section */
+.contact {
+  background-color: #fff;
+  color: var(--main-color);
+}
+.contact .circle {
+  width: 45px;
+  height: 45px;
+  background-color: var(--main-color);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.contact .circle:hover {
+  background-color:rgb(1, 54, 53);
+  transform: scale(1.1);
+}
+.contact h6 {
+  color: var(--main-color);
+}
+.contact p {
+  color: var(--text-gray);
+}
+.contact .form-control {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 10px 15px;
+  transition: 0.3s;
+}
+.contact .form-control:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+.btn-main {
+  background-color: var(--main-color);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+.btn-main:hover {
+  background-color: rgb(1, 54, 53);
+}
+/* End Contact SEction */
+/* Start Footer */
+.footer {
+  background-color: #f5f6f8;
+  padding-top: 60px;
+  padding-bottom: 30px;
+  color: #333;
+  font-size: 15px;
+}
+.footer h5 {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #000;
+}
+.footer a {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer a:hover {
+  color: var(--main-color, #005655);
+}
+.footer .iconsList {
+  padding-left: 0;
+  display: flex;
+}
+.footer .iconsList li {
+  margin-bottom: 8px;
+  list-style: none;
+}
+.footer .social-icons a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #ddd;
+  color: #333;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+.footer .social-icons a:hover {
+  background-color: var(--main-color, #005655);
+  color: #fff;
+  transform: translateY(-3px);
+}
+.footer .small {
+  color: #777;
+  margin-top: 40px;
+}
+/* End Footer Section */
+
+
+
+
+
+
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none;
+  }
+  .a:hover{
+    color: #000 !important;
+    
+  }
+ .section3{
+  background-color: #005655;
+ }
+ 
